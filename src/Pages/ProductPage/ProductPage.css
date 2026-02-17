@@ -1,0 +1,15 @@
+input {
+    padding: 8px;
+    border: 1px solid gray;
+    border-radius: 4px;
+    margin-bottom: 16px;
+  }
+  
+.product-page div {
+  display: grid;
+  justify-content: center;
+  grid-template-columns: 200fr 200fr 200fr 200fr;
+  justify-items: center;
+  gap: 16px;
+  background-color: white;
+}

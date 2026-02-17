@@ -1,0 +1,15 @@
+div {
+    border: 1px solid lightgray;
+    border-radius: 8px;
+    padding: 16px;
+    background-color: white;
+  }
+  
+  div:hover {
+    background-color: lightblue;
+  }
+  
+  img {
+    max-width: 100%;
+    border-radius: 4px;
+  }
